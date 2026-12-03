@@ -29,8 +29,8 @@ description: "یسوع نے کہا: «جا! جیسا تو نے ایمان لای
 
 مزید پڑھیں:
 
+- [رومی صوبیدار کا نوکر: میں بھی اختیار کے نیچے ہوں — Matthew 8:5-13](https://jonathanmccallum-ur.pages.dev/2026/11/24/the-centurions-servant/)
 - [کنعانی عورت: کتے بھی ٹکڑے کھاتے ہیں](https://jonathanmccallum-ur.pages.dev/2026/11/24/the-canaanite-woman/)
 - [خادم بادشاہ: اس نے ان کے پاؤں دھوئے](https://jonathanmccallum-ur.pages.dev/2026/11/24/the-servant-king/)
 - [بے رحم نوکر: بہت معاف کیا گیا، تھوڑا معاف کرتا ہے](https://jonathanmccallum-ur.pages.dev/2026/11/24/the-unforgiving-servant/)
 - [چھت سے نیچے اتارا گیا مفلوج آدمی: اٹھ، اپنی چارپائی اٹھا](https://jonathanmccallum-ur.pages.dev/2026/11/24/the-paralysed-man-through-the-roof/)
-- [کوڑھی شفا پا گیا: وہ جسے کوئی نہ چھوتا تھا](https://jonathanmccallum-ur.pages.dev/2026/11/24/the-leper-healed/)
